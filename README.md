@@ -4,7 +4,8 @@ Xem online: https://binhfoodsafety.github.io/dmaic-white-belt-training/
 
 Bộ slide đào tạo **DMAIC White Belt** cho trụ cột Cải tiến Trọng tâm (Focused Improvement – FI) trong TPM, viết lại theo bối cảnh **nhà máy cà phê hòa tan sấy lạnh (freeze-dried)** (rang & trích ly → ly tâm & cô đặc, thu hồi hương → bồn dịch đặc → tạo bọt N2 → cấp đông & nghiền → sấy thăng hoa → QC → đóng gói).
 
-- File bài giảng: [`output/DMAIC_White_Belt_Training_VN.pptx`](output/DMAIC_White_Belt_Training_VN.pptx) – 36 slide, có ghi chú cho giảng viên (speaker notes) ở từng slide.
+- File bài giảng: [`output/DMAIC_White_Belt_Training_VN.pptx`](output/DMAIC_White_Belt_Training_VN.pptx) – 36 slide; speaker notes gồm lời thuyết minh và ghi chú giảng viên.
+- Bản có thuyết minh (giọng đọc, tự chuyển slide): [`output/DMAIC_White_Belt_Training_VN_thuyet_minh.pptx`](output/DMAIC_White_Belt_Training_VN_thuyet_minh.pptx). Video MP4 (~16 phút) ở mục [Releases](https://github.com/binhfoodsafety/dmaic-white-belt-training/releases).
 - Bản trực quan: ít chữ, chủ yếu là icon, ảnh, biểu đồ và sơ đồ (bản đồ quy trình, Pareto, xương cá, chuỗi 5 Why, ma trận ưu tiên, thang chống tái diễn). Phần giải thích chi tiết nằm trong speaker notes.
 - Có lồng ghép best practice cập nhật: Gemba & Coaching Kata, "lỗi con người" theo HOP, đo chuyển đổi đến hàng đạt đầu tiên, dùng dữ liệu/AI nhưng kiểm chứng tại xưởng, thang chống tái diễn. Nguồn ở slide "Tài liệu tham khảo".
 - Ví dụ xuyên suốt: dự án giảm thành phẩm **out density** sau chuyển đổi PO. Các ví dụ "tại nhà máy" được ẩn danh hóa từ các sự cố/RCA thực tế (không tên người, khách hàng, mã PO, mã thiết bị).
@@ -40,3 +41,12 @@ npm run build
 - Ảnh thiết bị & sản phẩm sấy lạnh (`assets/img/fd_*.jpg`) lấy từ tài liệu đào tạo nội bộ.
 - Các ảnh còn lại trong [`assets/img/`](assets/img) lấy từ Wikimedia Commons (CC BY / CC BY-SA / Public domain). Tác giả, giấy phép và link gốc của từng ảnh nằm trong [`assets/img/credits.json`](assets/img/credits.json) và được ghi ở slide "Nguồn tham khảo & hình ảnh".
 - Slide OPL có ô trống "[ảnh màn hình SCADA]": thay bằng ảnh chụp màn hình thật của nhà máy.
+
+## Thuyết minh & video
+
+Lời thuyết minh từng slide nằm trong [`narration/narration.py`](narration/narration.py) (viết cho giọng đọc TTS: không ký hiệu, số đọc thành lời, viết tắt phiên âm).
+
+1. Đặt biến môi trường `VBEE_APP_ID`, `VBEE_TOKEN`, `VBEE_VOICE` (không ghi token vào file).
+2. Trong thư mục chứa `narration.py`: `python gen.py` → sinh `sNN.mp3` và `durations.json` (muốn đọc lại slide nào thì xóa mp3 của slide đó).
+3. `python add_trans.py <deck.pptx> stage.pptx` → thêm hiệu ứng chuyển slide và ghi thuyết minh vào speaker notes.
+4. Nhúng audio + thời gian tự chuyển slide và xuất MP4 bằng PowerPoint (COM: `AddMediaObject2`, `CreateVideo`).

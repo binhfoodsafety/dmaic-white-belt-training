@@ -20,6 +20,9 @@
   figcaption { font-size:.8rem; color:#7a6d66; padding:4px 10px; text-align:right; }
   #lb { display:none; position:fixed; inset:0; background:rgba(0,0,0,.88); align-items:center; justify-content:center; z-index:9; }
   #lb img { max-width:95vw; max-height:92vh; }
+  h2 { font-family:Cambria, Georgia, serif; color:#2C1B16; margin:24px 0 12px; }
+  video { width:100%; border-radius:6px; background:#000; box-shadow:0 1px 4px rgba(0,0,0,.2); }
+  .btn + .btn { margin-left:8px; }
   footer { text-align:center; font-size:.85rem; color:#7a6d66; padding:0 16px 40px; }
 </style>
 </head>
@@ -29,9 +32,14 @@
   <h1>DMAIC White Belt</h1>
   <p>Để sự cố không quay lại lần thứ hai</p>
   <p>Bài giảng cho nhà máy cà phê hòa tan sấy lạnh · Trụ cột FI – TPM · 36 slide</p>
-  <a class="btn" href="https://github.com/binhfoodsafety/dmaic-white-belt-training/raw/main/output/DMAIC_White_Belt_Training_VN.pptx">Tải file PowerPoint (.pptx)</a>
+  <a class="btn" href="https://github.com/binhfoodsafety/dmaic-white-belt-training/raw/main/output/DMAIC_White_Belt_Training_VN.pptx">Tải PowerPoint (.pptx)</a>
+  <a class="btn" href="https://github.com/binhfoodsafety/dmaic-white-belt-training/raw/main/output/DMAIC_White_Belt_Training_VN_thuyet_minh.pptx">PowerPoint có thuyết minh</a>
+  <a class="btn" href="https://github.com/binhfoodsafety/dmaic-white-belt-training/releases/latest">Video 1080p</a>
 </header>
 <main>
+  <h2>Video bài giảng có thuyết minh (~17 phút)</h2>
+  <video controls preload="metadata" poster="slides/s01.jpg" src="video.mp4"></video>
+  <h2>Toàn bộ slide</h2>
   <div class="grid">
     <figure id="s01"><img src="slides/s01.jpg" loading="lazy" alt="Slide 1"><figcaption>1</figcaption></figure>
     <figure id="s02"><img src="slides/s02.jpg" loading="lazy" alt="Slide 2"><figcaption>2</figcaption></figure>
