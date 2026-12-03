@@ -1,11 +1,10 @@
 # DMAIC White Belt – Bài giảng (tiếng Việt)
 
-Xem online: https://binhfoodsafety.github.io/dmaic-white-belt-training/
+Xem video bài giảng (chỉ xem trực tuyến): https://binhfoodsafety.github.io/dmaic-white-belt-training/
 
 Bộ slide đào tạo **DMAIC White Belt** cho trụ cột Cải tiến Trọng tâm (Focused Improvement – FI) trong TPM, viết lại theo bối cảnh **nhà máy cà phê hòa tan sấy lạnh (freeze-dried)** (rang & trích ly → ly tâm & cô đặc, thu hồi hương → bồn dịch đặc → tạo bọt N2 → cấp đông & nghiền → sấy thăng hoa → QC → đóng gói).
 
-- File bài giảng: [`output/DMAIC_White_Belt_Training_VN.pptx`](output/DMAIC_White_Belt_Training_VN.pptx) – 36 slide; speaker notes gồm lời thuyết minh và ghi chú giảng viên.
-- Bản có thuyết minh (giọng đọc, tự chuyển slide): [`output/DMAIC_White_Belt_Training_VN_thuyet_minh.pptx`](output/DMAIC_White_Belt_Training_VN_thuyet_minh.pptx). Video MP4 (~16 phút) ở mục [Releases](https://github.com/binhfoodsafety/dmaic-white-belt-training/releases).
+- File PowerPoint (36 slide, bản thường và bản có thuyết minh) chỉ lưu nội bộ, không đưa lên repo; tạo lại bằng `npm run build` (xem bên dưới).
 - Bản trực quan: ít chữ, chủ yếu là icon, ảnh, biểu đồ và sơ đồ (bản đồ quy trình, Pareto, xương cá, chuỗi 5 Why, ma trận ưu tiên, thang chống tái diễn). Phần giải thích chi tiết nằm trong speaker notes.
 - Có lồng ghép best practice cập nhật: Gemba & Coaching Kata, "lỗi con người" theo HOP, đo chuyển đổi đến hàng đạt đầu tiên, dùng dữ liệu/AI nhưng kiểm chứng tại xưởng, thang chống tái diễn. Nguồn ở slide "Tài liệu tham khảo".
 - Ví dụ xuyên suốt: dự án giảm thành phẩm **out density** sau chuyển đổi PO. Các ví dụ "tại nhà máy" được ẩn danh hóa từ các sự cố/RCA thực tế (không tên người, khách hàng, mã PO, mã thiết bị).

@@ -4,7 +4,7 @@
 # PAD: số giây im lặng thêm sau lời đọc (slide câu hỏi).
 
 N = {
-1: "Xin chào các bạn. Chào mừng các bạn đến với khóa đào tạo Đê Mai Ích, cấp đai trắng. "
+1: "Xin chào các bạn. Chào mừng các bạn đến với khóa đào tạo Đi Em AY AI SI, cấp đai trắng. "
    "Khóa học có một mục tiêu rất rõ: để sự cố không quay lại lần thứ hai. "
    "Mọi ví dụ trong bài đều lấy từ sự cố thật tại nhà máy cà phê hòa tan sấy lạnh của chúng ta. "
    "Tên người, tên khách hàng và mã lô đã được ẩn, số liệu đã làm tròn. "
@@ -16,7 +16,7 @@ N = {
    "Trong mười hai tháng, nhà máy có bảy mươi tư hồ sơ phân tích nguyên nhân. "
    "Khoảng hai phần ba là sự cố chất lượng. Và nhiều lỗi lặp lại từ ba lần trở lên với cùng một nguyên nhân. "
    "Vấn đề không phải chúng ta phân tích kém. Sự cố lặp lại cần một cách làm có hệ thống hơn. "
-   "Đó chính là Đê Mai Ích: tìm vì sao lỗi quay lại, và chặn nó dứt điểm.",
+   "Đó chính là Đi Em AY AI SI: tìm vì sao lỗi quay lại, và chặn nó dứt điểm.",
 
 3: "Hãy cùng đi theo hành trình của hạt cà phê. "
    "Từ rang và trích ly, cô đặc, tạo bọt bằng ni tơ, cấp đông và nghiền, sấy thăng hoa, cho đến kiểm tra và đóng gói. "
@@ -26,14 +26,14 @@ N = {
    "Các bạn hãy tự hỏi: công đoạn của mình đang nằm ở đâu trên bản đồ này?",
 
 4: "Sau khóa học, chúng ta mong các bạn đạt bốn điều. "
-   "Thứ nhất, hiểu Đê Mai Ích khác gì so với phân tích nhanh một sự cố. "
+   "Thứ nhất, hiểu Đi Em AY AI SI khác gì so với phân tích nhanh một sự cố. "
    "Thứ hai, dùng được tám công cụ cơ bản. "
    "Thứ ba, tự dẫn dắt một dự án thật. "
    "Và thứ tư, giữ được kết quả để lỗi không quay lại. "
    "Khi xuống xưởng, các bạn nhớ an toàn: mặc bảo hộ, tuân thủ thực hành sản xuất tốt, "
    "không mang đồ rời vào khu sản phẩm hở, và luôn đi theo cặp trong phòng lạnh.",
 
-5: "Đê Mai Ích thật ra chỉ là năm câu hỏi đơn giản. "
+5: "Đi Em AY AI SI thật ra chỉ là năm câu hỏi đơn giản. "
    "Xác định: vấn đề là gì, lớn cỡ nào. "
    "Đo lường: lỗi xảy ra ở đâu, khi nào nhiều nhất. "
    "Phân tích: tại sao, và bằng chứng ở đâu. "
@@ -42,7 +42,7 @@ N = {
    "Các bạn không cần nhớ tên tiếng Anh, chỉ cần nhớ năm câu hỏi này. "
    "Và nếu chưa đạt, quay lại bước đo lường hoặc phân tích. Điều đó hoàn toàn bình thường.",
 
-6: "Nhưng không phải chuyện gì cũng cần Đê Mai Ích. "
+6: "Nhưng không phải chuyện gì cũng cần Đi Em AY AI SI. "
    "Nguyên nhân đã rõ thì sửa ngay. Ví dụ đèn pin rơi vào máy nghiền, chúng ta chuyển sang dùng đèn đội đầu. "
    "Lỗi lặp lại, nguyên nhân chưa rõ, nằm trong một công đoạn, như lỗi tỷ trọng sau chuyển đổi, là đề tài đai trắng. "
    "Lỗi liên quan nhiều nguồn, nhiều công đoạn, như vi sinh trong dịch đặc, cần cấp đai cao hơn. "
@@ -216,7 +216,7 @@ N = {
 
 33: "Bây giờ đến phần thực hành. Mỗi nhóm chọn một sự cố quen mặt trong danh sách sự cố của nhà máy. "
     "Ví dụ: ẩm và hàng hai màu sau sự cố sấy, nhiễm chéo khi chuyển đổi, hay vật thể lạ trong phòng lạnh. "
-    "Nhóm sẽ đi qua mười hai nhiệm vụ, tương ứng với năm bước Đê Mai Ích. "
+    "Nhóm sẽ đi qua mười hai nhiệm vụ, tương ứng với năm bước Đi Em AY AI SI. "
     "Kết quả cuối cùng là một bảng tóm tắt dự án trên một trang khổ A ba, và mỗi nhóm trình bày trong ba phút.",
 
 34: "Hãy cùng kiểm tra nhanh với năm câu hỏi. "

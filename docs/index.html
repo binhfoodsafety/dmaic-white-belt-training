@@ -3,91 +3,29 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DMAIC White Belt – Bài giảng</title>
+<title>DMAIC White Belt – Video bài giảng</title>
 <style>
-  :root { --brown:#2C1B16; --accent:#8B4A2F; --bg:#F7F3F0; }
   * { box-sizing:border-box; }
-  body { margin:0; font-family:Calibri, "Segoe UI", Arial, sans-serif; background:var(--bg); color:#2b2420; }
-  header { background:var(--brown); color:#fff; padding:40px 24px; text-align:center; }
-  header h1 { margin:0 0 8px; font-family:Cambria, Georgia, serif; font-size:2.2rem; }
-  header p { margin:4px 0; opacity:.9; }
-  .dots span { display:inline-block; width:34px; height:34px; line-height:34px; border-radius:50%; margin:0 3px 14px; font-weight:bold; font-family:Cambria, Georgia, serif; }
-  .btn { display:inline-block; margin-top:18px; padding:12px 26px; background:#C98A3E; color:#fff; text-decoration:none; border-radius:6px; font-weight:bold; }
-  main { max-width:1100px; margin:0 auto; padding:28px 16px 60px; }
-  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); gap:16px; }
-  figure { margin:0; background:#fff; border-radius:6px; overflow:hidden; box-shadow:0 1px 4px rgba(0,0,0,.12); }
-  figure img { width:100%; display:block; cursor:zoom-in; }
-  figcaption { font-size:.8rem; color:#7a6d66; padding:4px 10px; text-align:right; }
-  #lb { display:none; position:fixed; inset:0; background:rgba(0,0,0,.88); align-items:center; justify-content:center; z-index:9; }
-  #lb img { max-width:95vw; max-height:92vh; }
-  h2 { font-family:Cambria, Georgia, serif; color:#2C1B16; margin:24px 0 12px; }
-  video { width:100%; border-radius:6px; background:#000; box-shadow:0 1px 4px rgba(0,0,0,.2); }
-  .btn + .btn { margin-left:8px; }
-  footer { text-align:center; font-size:.85rem; color:#7a6d66; padding:0 16px 40px; }
+  body { margin:0; font-family:Calibri, "Segoe UI", Arial, sans-serif; background:#2C1B16; color:#fff; }
+  header { padding:32px 20px 12px; text-align:center; }
+  header h1 { margin:0 0 6px; font-family:Cambria, Georgia, serif; font-size:2rem; }
+  header p { margin:4px 0; opacity:.85; }
+  .dots span { display:inline-block; width:30px; height:30px; line-height:30px; border-radius:50%; margin:0 3px 12px; font-weight:bold; font-family:Cambria, Georgia, serif; }
+  main { max-width:1100px; margin:0 auto; padding:12px 16px 40px; }
+  video { width:100%; border-radius:8px; background:#000; box-shadow:0 4px 18px rgba(0,0,0,.5); }
+  footer { text-align:center; font-size:.85rem; opacity:.7; padding:0 16px 32px; }
 </style>
 </head>
 <body>
 <header>
   <div class="dots"><span style="background:#8B4A2F">D</span><span style="background:#C98A3E">M</span><span style="background:#2E6F63">A</span><span style="background:#3E5C8A">I</span><span style="background:#6B3E6E">C</span></div>
   <h1>DMAIC White Belt</h1>
-  <p>Để sự cố không quay lại lần thứ hai</p>
-  <p>Bài giảng cho nhà máy cà phê hòa tan sấy lạnh · Trụ cột FI – TPM · 36 slide</p>
-  <a class="btn" href="https://github.com/binhfoodsafety/dmaic-white-belt-training/raw/main/output/DMAIC_White_Belt_Training_VN.pptx">Tải PowerPoint (.pptx)</a>
-  <a class="btn" href="https://github.com/binhfoodsafety/dmaic-white-belt-training/raw/main/output/DMAIC_White_Belt_Training_VN_thuyet_minh.pptx">PowerPoint có thuyết minh</a>
-  <a class="btn" href="https://github.com/binhfoodsafety/dmaic-white-belt-training/releases/latest">Video 1080p</a>
+  <p>Để sự cố không quay lại lần thứ hai · Nhà máy cà phê hòa tan sấy lạnh · Trụ cột FI – TPM</p>
+  <p>Video bài giảng có thuyết minh, khoảng 17 phút</p>
 </header>
 <main>
-  <h2>Video bài giảng có thuyết minh (~17 phút)</h2>
-  <video controls preload="metadata" poster="slides/s01.jpg" src="video.mp4"></video>
-  <h2>Toàn bộ slide</h2>
-  <div class="grid">
-    <figure id="s01"><img src="slides/s01.jpg" loading="lazy" alt="Slide 1"><figcaption>1</figcaption></figure>
-    <figure id="s02"><img src="slides/s02.jpg" loading="lazy" alt="Slide 2"><figcaption>2</figcaption></figure>
-    <figure id="s03"><img src="slides/s03.jpg" loading="lazy" alt="Slide 3"><figcaption>3</figcaption></figure>
-    <figure id="s04"><img src="slides/s04.jpg" loading="lazy" alt="Slide 4"><figcaption>4</figcaption></figure>
-    <figure id="s05"><img src="slides/s05.jpg" loading="lazy" alt="Slide 5"><figcaption>5</figcaption></figure>
-    <figure id="s06"><img src="slides/s06.jpg" loading="lazy" alt="Slide 6"><figcaption>6</figcaption></figure>
-    <figure id="s07"><img src="slides/s07.jpg" loading="lazy" alt="Slide 7"><figcaption>7</figcaption></figure>
-    <figure id="s08"><img src="slides/s08.jpg" loading="lazy" alt="Slide 8"><figcaption>8</figcaption></figure>
-    <figure id="s09"><img src="slides/s09.jpg" loading="lazy" alt="Slide 9"><figcaption>9</figcaption></figure>
-    <figure id="s10"><img src="slides/s10.jpg" loading="lazy" alt="Slide 10"><figcaption>10</figcaption></figure>
-    <figure id="s11"><img src="slides/s11.jpg" loading="lazy" alt="Slide 11"><figcaption>11</figcaption></figure>
-    <figure id="s12"><img src="slides/s12.jpg" loading="lazy" alt="Slide 12"><figcaption>12</figcaption></figure>
-    <figure id="s13"><img src="slides/s13.jpg" loading="lazy" alt="Slide 13"><figcaption>13</figcaption></figure>
-    <figure id="s14"><img src="slides/s14.jpg" loading="lazy" alt="Slide 14"><figcaption>14</figcaption></figure>
-    <figure id="s15"><img src="slides/s15.jpg" loading="lazy" alt="Slide 15"><figcaption>15</figcaption></figure>
-    <figure id="s16"><img src="slides/s16.jpg" loading="lazy" alt="Slide 16"><figcaption>16</figcaption></figure>
-    <figure id="s17"><img src="slides/s17.jpg" loading="lazy" alt="Slide 17"><figcaption>17</figcaption></figure>
-    <figure id="s18"><img src="slides/s18.jpg" loading="lazy" alt="Slide 18"><figcaption>18</figcaption></figure>
-    <figure id="s19"><img src="slides/s19.jpg" loading="lazy" alt="Slide 19"><figcaption>19</figcaption></figure>
-    <figure id="s20"><img src="slides/s20.jpg" loading="lazy" alt="Slide 20"><figcaption>20</figcaption></figure>
-    <figure id="s21"><img src="slides/s21.jpg" loading="lazy" alt="Slide 21"><figcaption>21</figcaption></figure>
-    <figure id="s22"><img src="slides/s22.jpg" loading="lazy" alt="Slide 22"><figcaption>22</figcaption></figure>
-    <figure id="s23"><img src="slides/s23.jpg" loading="lazy" alt="Slide 23"><figcaption>23</figcaption></figure>
-    <figure id="s24"><img src="slides/s24.jpg" loading="lazy" alt="Slide 24"><figcaption>24</figcaption></figure>
-    <figure id="s25"><img src="slides/s25.jpg" loading="lazy" alt="Slide 25"><figcaption>25</figcaption></figure>
-    <figure id="s26"><img src="slides/s26.jpg" loading="lazy" alt="Slide 26"><figcaption>26</figcaption></figure>
-    <figure id="s27"><img src="slides/s27.jpg" loading="lazy" alt="Slide 27"><figcaption>27</figcaption></figure>
-    <figure id="s28"><img src="slides/s28.jpg" loading="lazy" alt="Slide 28"><figcaption>28</figcaption></figure>
-    <figure id="s29"><img src="slides/s29.jpg" loading="lazy" alt="Slide 29"><figcaption>29</figcaption></figure>
-    <figure id="s30"><img src="slides/s30.jpg" loading="lazy" alt="Slide 30"><figcaption>30</figcaption></figure>
-    <figure id="s31"><img src="slides/s31.jpg" loading="lazy" alt="Slide 31"><figcaption>31</figcaption></figure>
-    <figure id="s32"><img src="slides/s32.jpg" loading="lazy" alt="Slide 32"><figcaption>32</figcaption></figure>
-    <figure id="s33"><img src="slides/s33.jpg" loading="lazy" alt="Slide 33"><figcaption>33</figcaption></figure>
-    <figure id="s34"><img src="slides/s34.jpg" loading="lazy" alt="Slide 34"><figcaption>34</figcaption></figure>
-    <figure id="s35"><img src="slides/s35.jpg" loading="lazy" alt="Slide 35"><figcaption>35</figcaption></figure>
-    <figure id="s36"><img src="slides/s36.jpg" loading="lazy" alt="Slide 36"><figcaption>36</figcaption></figure>
-  </div>
+  <video controls controlsList="nodownload" disablePictureInPicture oncontextmenu="return false" preload="metadata" poster="poster.jpg" src="video.mp4"></video>
 </main>
-<footer>Icon: Tabler Icons (MIT) · Ảnh hạt rang: Wikimedia Commons (CC BY-SA 4.0) · Ghi chú giảng viên có trong file .pptx</footer>
-<div id="lb" onclick="this.style.display='none'"><img alt=""></div>
-<script>
-  document.querySelectorAll('figure img').forEach(function (im) {
-    im.addEventListener('click', function () {
-      var lb = document.getElementById('lb'); lb.querySelector('img').src = im.src; lb.style.display = 'flex';
-    });
-  });
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') document.getElementById('lb').style.display = 'none'; });
-</script>
+<footer>Icon: Tabler Icons (MIT) · Ảnh hạt rang: Wikimedia Commons (CC BY-SA 4.0)</footer>
 </body>
 </html>

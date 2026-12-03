@@ -1,3 +1,5 @@
 node_modules/
 ~$*.pptx
 Ref/
+output/*.pptx
+output/*.mp4
