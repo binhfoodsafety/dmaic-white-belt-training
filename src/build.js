@@ -2,7 +2,7 @@
 // Bối cảnh: nhà máy cà phê hòa tan sấy lạnh: rang → trích ly → cô đặc → bồn dịch đặc → tạo bọt (N2)
 //           → cấp đông & nghiền → sấy thăng hoa → đóng gói
 // Ví dụ từ sự cố thực tế của nhà máy (ẩn danh, số liệu làm tròn/minh họa) + best practice cập nhật.
-// Icon: Tabler Icons (MIT). Ảnh: Wikimedia Commons (xem assets/img/credits.json và slide "Nguồn").
+// Icon: Tabler Icons (MIT). Ảnh: Wikimedia Commons + ảnh thiết bị từ tài liệu đào tạo nội bộ (xem assets/img/credits.json và slide "Nguồn").
 // Chạy: node src/build.js  → output/DMAIC_White_Belt_Training_VN.pptx
 const path = require("path");
 const fs = require("fs");
@@ -177,11 +177,11 @@ async function main() {
   section("Mở đầu");
   {
     const s = newSlide("DARK_TITLE");
-    await photo(s, "instant_coffee", 7.6, 0, 5.73, 7.5);
+    await photo(s, "fd_granules", 7.6, 0, 5.73, 7.5);
     dmaicDots(s, 0.8, 1.2);
     s.addText("DMAIC White Belt", { placeholder: "title" });
     s.addText("Để sự cố không quay lại lần thứ hai\n\nNhà máy cà phê hòa tan sấy lạnh  |  Trụ cột FI – TPM", { placeholder: "body" });
-    s.addNotes("Khóa thực hành 2 ngày, có 1 buổi xuống xưởng. Mọi ví dụ lấy từ sự cố thật của nhà máy (đã ẩn tên người, khách hàng, mã lô; số liệu làm tròn). Cuối khóa mỗi nhóm chọn một sự cố lặp lại để làm dự án thật.");
+    s.addNotes("Khóa thực hành, có buổi xuống xưởng. Mọi ví dụ lấy từ sự cố thật của nhà máy (đã ẩn tên người, khách hàng, mã lô; số liệu làm tròn). Cuối khóa mỗi nhóm chọn một sự cố lặp lại để làm dự án thật.");
   }
   {
     const s = await content("Nghe có quen không?", null, "Hỏi lớp: ai nghe những câu này trong tuần qua? Mời 2–3 người kể một sự cố 'quen mặt'. Dẫn dắt: không phải RCA kém, mà sự cố lặp lại cần cách làm có hệ thống hơn – đó là DMAIC. Số liệu: 74 hồ sơ RCA trong 12 tháng, 49 là chất lượng.");
@@ -202,10 +202,10 @@ async function main() {
     const st = [
       ["roasted_beans", "Rang & trích ly", "Màu, hương", 6],
       [null, "Cô đặc & dịch đặc", "Vi sinh", 5, "droplet"],
-      ["n2_cylinder", "Tạo bọt (N2)", "Density", 8],
-      [null, "Cấp đông & nghiền", "Vật thể lạ", 4, "snowflake"],
-      ["freeze_dryer", "Sấy thăng hoa", "Ẩm, 2 màu", 8],
-      ["granule_sem", "QC & đóng gói", "Bao bì, nhãn", 10],
+      ["fd_foaming", "Tạo bọt (N2)", "Density", 8],
+      ["fd_granulation", "Cấp đông & nghiền", "Vật thể lạ", 4],
+      ["fd_cabinet", "Sấy thăng hoa", "Ẩm, 2 màu", 8],
+      ["fd_product", "QC & đóng gói", "Bao bì, nhãn", 10],
     ];
     const w = 1.88, gap = 0.164;
     for (let i = 0; i < st.length; i++) {
@@ -222,17 +222,10 @@ async function main() {
     txt(s, "Vòng đỏ = số RCA chất lượng / 12 tháng (49 hồ sơ). Nhiễm chéo khi chuyển đổi (6) xảy ra ở nhiều công đoạn.", { x: 0.6, y: 6.2, w: 12.1, h: 0.45, fontSize: 14, italic: true, color: GREY });
   }
   {
-    const s = await content("Sau 2 ngày, anh chị sẽ…", null, "An toàn khi xuống xưởng: bảo hộ, GMP, không mang đồ rời (đèn pin, bút…) vào khu sản phẩm hở, cẩn thận nước nóng/hơi ở trích ly, mặc ấm và đi theo cặp trong phòng lạnh. Nội quy: đúng giờ, điện thoại im lặng, nói bằng dữ liệu.");
+    const s = await content("Sau khóa học, anh chị sẽ…", null, "An toàn khi xuống xưởng: bảo hộ, GMP, không mang đồ rời (đèn pin, bút…) vào khu sản phẩm hở, cẩn thận nước nóng/hơi ở trích ly, mặc ấm và đi theo cặp trong phòng lạnh. Nội quy: đúng giờ, điện thoại im lặng, nói bằng dữ liệu.");
     const g = [["school", "Hiểu", "DMAIC khác RCA nhanh", T.accent1], ["tool", "Dùng được", "8 công cụ cơ bản", T.accent2], ["users", "Dẫn dắt", "1 dự án thật", T.accent3], ["shield-check", "Giữ được", "lỗi không quay lại", T.accent5]];
-    for (let i = 0; i < 4; i++) await tile(s, 0.6 + i * 3.05, 1.5, 2.85, 2.65, g[i][0], g[i][3], g[i][1], g[i][2], { headSize: 20, subSize: 15 });
-    const days = [["Ngày 1", "Sự cố nhà máy · DEFINE · MEASURE", T.accent1], ["Ngày 2", "Xuống xưởng · ANALYSE · IMPROVE · CONTROL", T.accent3]];
-    for (let i = 0; i < 2; i++) {
-      const y = 4.45 + i * 0.85;
-      s.addShape(pres.shapes.RECTANGLE, { x: 0.6, y, w: 1.6, h: 0.7, fill: { color: days[i][2] }, line: { color: days[i][2] } });
-      txt(s, days[i][0], { x: 0.6, y, w: 1.6, h: 0.7, fontSize: 17, bold: true, color: "FFFFFF", align: "center", valign: "middle" });
-      txt(s, days[i][1], { x: 2.4, y, w: 10.3, h: 0.7, fontSize: 18, valign: "middle", color: T.dk1 });
-    }
-    await bar(s, "alert-triangle", "An toàn:", T.accent6, "FBEFEA", "bảo hộ & GMP · không mang đồ rời vào khu sản phẩm hở · đi theo cặp trong phòng lạnh", 6.2, 0.6);
+    for (let i = 0; i < 4; i++) await tile(s, 0.6 + i * 3.05, 1.7, 2.85, 2.9, g[i][0], g[i][3], g[i][1], g[i][2], { headSize: 20, subSize: 15 });
+    await bar(s, "alert-triangle", "An toàn:", T.accent6, "FBEFEA", "bảo hộ & GMP · không mang đồ rời vào khu sản phẩm hở · đi theo cặp trong phòng lạnh", 5.1, 0.7);
   }
 
   // =====================================================================
@@ -253,7 +246,7 @@ async function main() {
     await bar(s, "refresh", "Chưa đạt?", T.accent6, "FBEFEA", "quay lại Measure / Analyse – đó là bình thường.", 6.0, 0.65);
   }
   {
-    const s = await content("Không phải chuyện gì cũng cần DMAIC", null, "Nguyên nhân rõ: sửa ngay. Lặp lại, nguyên nhân chưa rõ, trong 1 công đoạn: White Belt. Nhiều nguồn, nhiều công đoạn: Yellow/Green Belt. Lộ trình tham khảo: WB 2 ngày + 1 dự án; YB +3 ngày; GB +5–8 ngày, có lợi ích tài chính.");
+    const s = await content("Không phải chuyện gì cũng cần DMAIC", null, "Nguyên nhân rõ: sửa ngay. Lặp lại, nguyên nhân chưa rõ, trong 1 công đoạn: White Belt. Nhiều nguồn, nhiều công đoạn: Yellow/Green Belt. GB thường có mục tiêu lợi ích tài chính.");
     const lv = [
       ["hand-stop", "Sửa ngay", "Đèn pin rơi vào máy nghiền → dùng đèn đội đầu", T.accent2],
       ["target", "White Belt", "Out density sau chuyển đổi PO", T.accent1],
@@ -434,8 +427,8 @@ async function main() {
     "Analyse: xuống xưởng, khôi phục điều kiện cơ bản, rồi xương cá, 5 Why, kiểm chứng. Analyse và Improve thường lặp lại vài vòng.");
   {
     const s = await content("Xuống xưởng – đưa máy về chuẩn trước", "A", "Go & See: đứng xem trọn một lần chuyển đổi, đọc trend TS/valve N2/density trên SCADA, so mẫu đạt và không đạt, hỏi cả 3 ca 'chỉnh N2 dựa vào đâu?'. Điều kiện cơ bản từ hồ sơ RCA: lọc hệ phun dầu hương; gasket bộ trao đổi nhiệt; nước vệ sinh lọt vào hộp số; nắp đường hồi bụi bồn melting không kín; xả air sau emergency cooling. Với khu sấy lạnh: khe định lượng máy rải khay bị fines bám → khay đầy/vơi không đều (nguồn của wet spot); đá/tuyết ở cửa lock khay; kiểm tra rò chân không định kỳ; nhiệt độ dịch vào tạo bọt; khay chờ lâu ngoài lock bị ấm lên (bề mặt sáng màu, có thể chảy cục bộ). Với density: hiệu chuẩn cân, kiểm tra van N2, áp N2 ≥ 5 bar, cánh khuấy. Đo lại KPI rồi mới phân tích phần còn lại.");
-    await photo(s, "roastery_worker", 0.6, 1.5, 5.2, 4.3);
-    txt(s, "Đứng xem trọn 1 lần chuyển đổi · hỏi cả 3 ca", { x: 0.6, y: 5.85, w: 5.2, h: 0.35, fontSize: 13, italic: true, color: GREY });
+    await photo(s, "fd_cabinet_open", 0.6, 1.5, 5.2, 4.3);
+    txt(s, "Mở buồng sấy khi dừng máy: khay, tấm gia nhiệt, cửa lock", { x: 0.6, y: 5.85, w: 5.2, h: 0.35, fontSize: 13, italic: true, color: GREY });
     const bc = [["vacuum-cleaner", "Làm sạch", "khe rải khay bám fines"], ["snowflake", "Kiểm tra", "đá/tuyết ở cửa lock khay"], ["shield-check", "Làm kín", "rò chân không buồng sấy"], ["temperature", "Đúng nhiệt độ", "dịch vào tạo bọt 5 ± 2 °C"], ["adjustments", "Đúng áp", "N2 ≥ 5 bar"]];
     for (let i = 0; i < 5; i++) await row(s, 6.3, 1.55 + i * 0.88, 6.4, bc[i][0], T.accent3, bc[i][1], bc[i][2], { d: 0.65, hw: 1.9, headSize: 17, subSize: 15 });
     await realCase(s, "đèn pin cầm tay rơi vào máy nghiền – xuống xưởng mới thấy thiếu đèn đội đầu.", 6.25, 0.6);
@@ -443,8 +436,8 @@ async function main() {
   {
     const s = await content("Nhìn kỹ: cùng là “2 màu” – nhưng là 2 bệnh", "A", "Ví dụ về đi xem tận nơi và chia nhỏ dữ liệu. Phiếu RCA ghi chung 'hàng 2 màu', nhưng lấy mẫu soi kỹ thì có 2 dạng: (1) hạt sáng lẫn hạt tối – sinh ra trong buồng sấy, do giai đoạn đầu sấy quá nhanh (các vùng gia nhiệt đầu quá nóng) → hạ nhiệt độ vài vùng đầu, có thể phải giảm công suất; (2) một hạt có cả mảng sáng và tối – sinh ra ở tạo bọt/cấp đông do bọt không ổn định, thấy được ngay trên hạt đông trước khi sấy → chỉnh làm lạnh sơ bộ, áp line tạo bọt/tốc độ thiết bị trao đổi nhiệt. Gộp chung 2 dạng vào một xương cá sẽ phân tích sai chỗ.");
     const cases = [
-      ["Hạt sáng lẫn hạt tối", "Sinh ra ở: buồng sấy", "Giai đoạn đầu sấy quá nhanh", "Hạ nhiệt vài vùng gia nhiệt đầu", "freeze_dryer", false],
-      ["Một hạt hai màu", "Sinh ra ở: tạo bọt & cấp đông", "Bọt không ổn định – thấy trước khi sấy", "Chỉnh làm lạnh sơ bộ / áp tạo bọt", "n2_cylinder", true],
+      ["Hạt sáng lẫn hạt tối", "Sinh ra ở: buồng sấy", "Giai đoạn đầu sấy quá nhanh", "Hạ nhiệt vài vùng gia nhiệt đầu", "fd_twotone", false],
+      ["Một hạt hai màu", "Sinh ra ở: tạo bọt & cấp đông", "Bọt không ổn định – thấy trước khi sấy", "Chỉnh làm lạnh sơ bộ / áp tạo bọt", "fd_foaming", true],
     ];
     for (let k = 0; k < 2; k++) {
       const c = cases[k], x0 = 0.6 + k * 6.2, col = k ? T.accent2 : T.accent4;
@@ -559,7 +552,7 @@ async function main() {
   }
   {
     const s = await content("Có bằng chứng chưa?", "A", "Mỗi nguyên nhân cần một bằng chứng: trend SCADA, đo lại, thử nghiệm. Chi tiết: N2 – đối chiếu 10 lần chuyển đổi, 8/10 lần TS đổi ≥ 1,5% đều out, 2 lần TS gần như không đổi đều đạt; dry mix ≥ 20% → density tăng 6–10 g/L; cân: kiểm tra chéo 2 cân + mẫu chuẩn, lệch ≤ 1 g/L; áp N2 ≥ 5 bar 95% thời gian. Phân tích dữ liệu/AI giúp lọc nhanh nhưng tương quan chưa phải nguyên nhân. Số liệu minh họa.");
-    await photo(s, "scada_room", 0.6, 1.5, 4.6, 4.3);
+    await photo(s, "fd_sample", 0.6, 1.5, 4.6, 4.3);
     const ev = [["N2 không chỉnh theo TS", "8/10 lần đổi TS đều out", true], ["Dry mix lỗi tỷ lệ cao", "≥ 20% → +6–10 g/L", true], ["Cân density sai", "Lệch ≤ 1 g/L", false], ["Áp N2 thấp", "≥ 5 bar 95% thời gian", false]];
     for (let i = 0; i < 4; i++) {
       const y = 1.5 + i * 1.1;
@@ -742,8 +735,9 @@ async function main() {
     txt(s, "Best practice", { x: 1.15, y: 1.5, w: 5, h: 0.45, fontSize: 17, bold: true, color: T.accent1, valign: "middle" });
     s.addText(refs.map((t, i) => ({ text: t, options: { bullet: true, breakLine: i < refs.length - 1, paraSpaceAfter: 6 } })), { x: 0.6, y: 2.05, w: 5.9, h: 4.6, fontSize: 13, color: T.dk2, valign: "top", isTextBox: true, margin: 0 });
     await icon(s, "eye", 6.9, 1.5, 0.45, T.accent3);
-    txt(s, "Hình ảnh (Wikimedia Commons)", { x: 7.45, y: 1.5, w: 5, h: 0.45, fontSize: 17, bold: true, color: T.accent3, valign: "middle" });
-    const cr = Object.values(CREDITS).map((c) => `${c.title.replace(/\.(jpe?g|png)$/i, "").slice(0, 48)} – ${c.author.slice(0, 32)} – ${c.license}`);
+    txt(s, "Hình ảnh", { x: 7.45, y: 1.5, w: 5, h: 0.45, fontSize: 17, bold: true, color: T.accent3, valign: "middle" });
+    const cr = Object.values(CREDITS).filter((c) => !c.internal).map((c) => `${c.title.replace(/\.(jpe?g|png)$/i, "").slice(0, 48)} – ${c.author.slice(0, 32)} – ${c.license}`);
+    cr.push("Ảnh thiết bị & sản phẩm sấy lạnh: tài liệu đào tạo nội bộ – chỉ dùng nội bộ");
     cr.push("Icon: Tabler Icons – MIT");
     s.addText(cr.map((t, i) => ({ text: t, options: { bullet: true, breakLine: i < cr.length - 1, paraSpaceAfter: 4 } })), { x: 6.9, y: 2.05, w: 5.8, h: 4.6, fontSize: 11, color: T.dk2, valign: "top", isTextBox: true, margin: 0 });
   }

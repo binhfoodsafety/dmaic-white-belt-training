@@ -1,11 +1,4 @@
 {
- "instant_coffee": {
-  "title": "Instant coffee.jpg",
-  "author": "Editor at Large",
-  "license": "CC BY-SA 2.5",
-  "page": "https://commons.wikimedia.org/wiki/File:Instant_coffee.jpg",
-  "file": "instant_coffee.jpg"
- },
  "roasted_beans": {
   "title": "Roasted coffee beans on the surface. 01.jpg",
   "author": "A S M Jobaer",
@@ -13,39 +6,68 @@
   "page": "https://commons.wikimedia.org/wiki/File:Roasted_coffee_beans_on_the_surface._01.jpg",
   "file": "roasted_beans.jpg"
  },
- "freeze_dryer": {
-  "title": "Production freeze dryer.JPG",
-  "author": "en:user:Millrock",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Production_freeze_dryer.JPG",
-  "file": "freeze_dryer.jpg"
+ "fd_granules": {
+  "title": "Cà phê sấy lạnh thành phẩm",
+  "author": "",
+  "license": "Tài liệu đào tạo nội bộ",
+  "page": "",
+  "file": "fd_granules.jpg",
+  "internal": true
  },
- "granule_sem": {
-  "title": "From coffee bean to instant coffee 06.jpg",
-  "author": "Heiti Paves",
-  "license": "CC BY 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:From_coffee_bean_to_instant_coffee_06.jpg",
-  "file": "granule_sem.jpg"
+ "fd_twotone": {
+  "title": "Hạt sáng lẫn hạt tối",
+  "author": "",
+  "license": "Tài liệu đào tạo nội bộ",
+  "page": "",
+  "file": "fd_twotone.jpg",
+  "internal": true
  },
- "n2_cylinder": {
-  "title": "A nitrogen gas cylinder with pressure-relief devices.jpg",
-  "author": "Seaborg",
-  "license": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:A_nitrogen_gas_cylinder_with_pressure-relief_devices.jpg",
-  "file": "n2_cylinder.jpg"
+ "fd_foaming": {
+  "title": "Khu làm lạnh & tạo bọt",
+  "author": "",
+  "license": "Tài liệu đào tạo nội bộ",
+  "page": "",
+  "file": "fd_foaming.jpg",
+  "internal": true
  },
- "roastery_worker": {
-  "title": "A worker at the roastery checks on the progress of coffee beans in the roasting machine.jpg",
-  "author": "Jameswasswa",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:A_worker_at_the_roastery_checks_on_the_progress_of_coffee_beans_in_the_roasting_machine.jpg",
-  "file": "roastery_worker.jpg"
+ "fd_granulation": {
+  "title": "Khu nghiền hạt đông",
+  "author": "",
+  "license": "Tài liệu đào tạo nội bộ",
+  "page": "",
+  "file": "fd_granulation.jpg",
+  "internal": true
  },
- "scada_room": {
-  "title": "US Navy 110328-N-OJ170-009 Hideji Kawasaki operates the supervisory control and data acquisition (SCADA) system to balance an electrical load insid.jpg",
-  "author": "U.S. Navy photo by Joe Schmitt",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:US_Navy_110328-N-OJ170-009_Hideji_Kawasaki_operates_the_supervisory_control_and_data_acquisition_(SCADA)_system_to_balance_an_electrical_load_insid.jpg",
-  "file": "scada_room.jpg"
+ "fd_cabinet": {
+  "title": "Buồng sấy thăng hoa",
+  "author": "",
+  "license": "Tài liệu đào tạo nội bộ",
+  "page": "",
+  "file": "fd_cabinet.jpg",
+  "internal": true
+ },
+ "fd_cabinet_open": {
+  "title": "Buồng sấy mở – khung khay & tấm gia nhiệt",
+  "author": "",
+  "license": "Tài liệu đào tạo nội bộ",
+  "page": "",
+  "file": "fd_cabinet_open.jpg",
+  "internal": true
+ },
+ "fd_product": {
+  "title": "Mẫu thành phẩm",
+  "author": "",
+  "license": "Tài liệu đào tạo nội bộ",
+  "page": "",
+  "file": "fd_product.jpg",
+  "internal": true
+ },
+ "fd_sample": {
+  "title": "Mẫu hạt sấy lạnh cận cảnh",
+  "author": "",
+  "license": "Tài liệu đào tạo nội bộ",
+  "page": "",
+  "file": "fd_sample.jpg",
+  "internal": true
  }
 }
