@@ -1,0 +1,17 @@
+{
+  "name": "dmaic-white-belt-training",
+  "version": "1.0.0",
+  "description": "Bài giảng DMAIC White Belt (tiếng Việt) cho nhà máy sản xuất capsule cà phê",
+  "main": "src/build.js",
+  "scripts": {
+    "build": "node src/build.js"
+  },
+  "author": "",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "dependencies": {
+    "jszip": "^3.10.2",
+    "pptxgenjs": "^3.12.0"
+  },
+  "private": true
+}
