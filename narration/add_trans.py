@@ -2,12 +2,15 @@ import sys
 from lxml import etree
 from pptx import Presentation
 from pptx.oxml.ns import qn
+import os
 sys.path.insert(0, ".")
+sys.path.insert(1, os.path.dirname(os.path.abspath(__file__)))
+import narration
 from narration import N
 P_NS = "http://schemas.openxmlformats.org/presentationml/2006/main"
 MC = "http://schemas.openxmlformats.org/markup-compatibility/2006"
 P14 = "http://schemas.microsoft.com/office/powerpoint/2010/main"
-INTRO = {1, 36}; QUESTION = {2, 34}; SECTION = {8, 12, 17, 25, 29}
+INTRO = getattr(narration, "INTRO", {1, 36}); QUESTION = getattr(narration, "QUESTION", {2, 34}); SECTION = getattr(narration, "SECTION", {8, 12, 17, 25, 29})
 def xml_for(i):
     if i in INTRO: inner, fb, spd, dur = None, '<p:fade/>', "slow", None
     elif i in QUESTION: inner, fb, spd, dur = '<p14:prism/>', '<p:fade/>', "slow", "1400"

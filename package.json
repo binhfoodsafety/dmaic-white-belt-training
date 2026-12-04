@@ -1,10 +1,11 @@
 {
   "name": "dmaic-white-belt-training",
   "version": "1.0.0",
-  "description": "Bài giảng DMAIC White Belt (tiếng Việt) cho nhà máy sản xuất capsule cà phê",
+  "description": "Bài giảng DMAIC White Belt và Go See – Think – Do (tiếng Việt) – nhà máy cà phê hòa tan sấy lạnh",
   "main": "src/build.js",
   "scripts": {
-    "build": "node src/build.js"
+    "build": "node src/build.js",
+    "build:gstd": "node src/build_gstd.js"
   },
   "author": "",
   "license": "UNLICENSED",

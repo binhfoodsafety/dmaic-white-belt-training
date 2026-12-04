@@ -1,5 +1,6 @@
 import json, os, subprocess, sys
 sys.path.insert(0, ".")
+sys.path.insert(1, os.path.dirname(os.path.abspath(__file__)))
 from vbee import submit, poll, download
 from narration import N
 for i, txt in sorted(N.items()):
